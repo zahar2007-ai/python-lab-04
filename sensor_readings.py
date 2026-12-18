@@ -21,6 +21,7 @@ if __name__ == "__main__":
     print(f"Исходные записи: {readings}")
     print(f"Средняя температура: {average:.2f}")
     if selected:
-        print(f"Выше средней: {selected}")
+        for name, temperature in selected:
+            print(f"{name}: {temperature:.2f}")
     else:
-        print("Нет подходящих записей")
+        print("Измерений выше среднего нет")
